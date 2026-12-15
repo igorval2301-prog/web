@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Шалена білка - Запис на скелелазіння</title>
+
+    <link rel="stylesheet" href="style.css" type="text/css">
+</head>
+<body>
+<main class="card">
+    <h1>Crazy Bilka</h1>
+    <p class="subtitle">Запишіться на заняття у нашому скеледромі: підберемо трасу та інструктора.</p>
+    <form id="booking-form" novalidate>
+        <div class="field">
+            <label for="username">Ім'я користувача</label>
+            <input id="username" type="text">
+            <small id="username-error" class="error"></small>
+        </div>
+        <div class="field">
+            <label for="email">Електронна пошта</label>
+            <input id="email" type="email">
+            <small id="email-error" class="error"></small>
+        </div>
+        <div class="field">
+            <label for="route">Назва траси</label>
+            <input id="route" type="text">
+            <small id="route-error" class="error"></small>
+        </div>
+        <div class="field">
+            <label for="code">Код заявки</label>
+            <input id="code" type="text" maxlength="4">
+            <small class="hint">Приклад коду: CB23</small>
+            <small id="code-error" class="error"></small>
+        </div>
+        <div class="field">
+            <label class="terms"><input id="terms" type="checkbox"> Погоджуюся з правилами безпеки скеледрому</label>
+            <small id="terms-error" class="error"></small>
+        </div>
+        <button class="submit" type="submit">Записатися на трасу</button>
+        <p id="result"></p>
+    </form>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
